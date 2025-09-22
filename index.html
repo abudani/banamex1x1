@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banamex 1x1 - Fomento Social Banamex</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+        }
+        .banamex-red {
+            background-color: #E30613;
+        }
+        .banamex-light-red {
+            color: #FF4136;
+        }
+        .monitor-card {
+            background: linear-gradient(135deg, #1f2937, #111827);
+            color: white;
+        }
+        .donation-button {
+            background: linear-gradient(45deg, #E30613, #C00000);
+            transition: all 0.3s ease;
+        }
+        .donation-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(227, 6, 19, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Barra de Navegación -->
+    <header class="bg-white shadow-sm sticky top-0 z-40">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-gray-900">Banamex 1x1</h1>
+            <nav>
+                <a href="#donar" class="text-red-600 hover:text-red-800 font-semibold transition-colors duration-200">Donar</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <main>
+        <section class="banamex-red text-white py-16 md:py-20">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4 leading-tight">
+                    Fomento Social Banamex
+                </h2>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8">
+                    Atención inmediata y recuperación frente a desastres, resiliencia comunitaria y medios de vida sostenibles. Tu ayuda salva vidas.
+                </p>
+                <a href="#donar" class="inline-block bg-white text-red-600 hover:bg-gray-200 font-bold py-3 px-8 rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105">
+                    Donar Ahora
+                </a>
+            </div>
+        </section>
+
+        <!-- Monitor en Tiempo Real -->
+        <section class="py-16 md:py-24" id="monitor">
+            <div class="container mx-auto px-4">
+                <h3 class="text-3xl md:text-4xl font-bold text-center mb-12">Monitor de Necesidades en Tiempo Real</h3>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                    <!-- Mapa de Zonas Afectadas -->
+                    <div class="bg-white rounded-3xl shadow-xl p-6 md:p-8 flex flex-col items-center justify-center text-center">
+                        <h4 class="text-xl md:text-2xl font-semibold mb-4 text-gray-900">Mapa de Zonas Afectadas</h4>
+                        <img src="https://placehold.co/600x400/E2E8F0/1A202C?text=Mapa+de+México" alt="Mapa de México con zonas afectadas" class="w-full h-auto rounded-xl shadow-lg mb-4">
+                        <p class="text-gray-600">Representación visual de las áreas con mayor necesidad de apoyo.</p>
+                    </div>
+
+                    <!-- Indicadores de Necesidades -->
+                    <div class="monitor-card rounded-3xl shadow-xl p-6 md:p-8">
+                        <h4 class="text-xl md:text-2xl font-semibold mb-6 text-white text-center">Indicadores de Necesidades</h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div class="bg-gray-800 p-6 rounded-2xl shadow-inner">
+                                <p class="text-3xl font-bold text-orange-400" id="food-need-counter">0%</p>
+                                <p class="text-sm uppercase tracking-wide opacity-75 mt-2">Necesidad de Alimento</p>
+                            </div>
+                            <div class="bg-gray-800 p-6 rounded-2xl shadow-inner">
+                                <p class="text-3xl font-bold text-purple-400" id="water-need-counter">0%</p>
+                                <p class="text-sm uppercase tracking-wide opacity-75 mt-2">Necesidad de Agua</p>
+                            </div>
+                            <div class="bg-gray-800 p-6 rounded-2xl shadow-inner">
+                                <p class="text-3xl font-bold text-red-400" id="shelter-need-counter">0%</p>
+                                <p class="text-sm uppercase tracking-wide opacity-75 mt-2">Necesidad de Refugio</p>
+                            </div>
+                            <div class="bg-gray-800 p-6 rounded-2xl shadow-inner">
+                                <p class="text-3xl font-bold text-green-400" id="medical-need-counter">0%</p>
+                                <p class="text-sm uppercase tracking-wide opacity-75 mt-2">Necesidad de Apoyo Médico</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seccion de Casos de Apoyo -->
+        <section class="bg-white py-16 md:py-24">
+            <div class="container mx-auto px-4">
+                <h3 class="text-3xl md:text-4xl font-bold text-center mb-12">Nuestra Labor en Desastres Previos</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Tarjeta Huracán OTIS -->
+                    <div class="bg-gray-50 rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-red-600 mb-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                        </svg>
+                        <h4 class="text-xl font-bold mb-2">Huracán OTIS</h4>
+                        <p class="text-gray-600">
+                            Apoyamos a las familias afectadas en Acapulco con la entrega de miles de despensas, kits de higiene y materiales para la reconstrucción de sus hogares.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta COVID-19 -->
+                    <div class="bg-gray-50 rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-red-600 mb-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8v-2h3V8h2v3h3v2h-3v4h-2z"/>
+                        </svg>
+                        <h4 class="text-xl font-bold mb-2">Pandemia COVID-19</h4>
+                        <p class="text-gray-600">
+                            Movilizamos recursos para apoyar a personal médico y a comunidades vulnerables con equipo de protección, alimento y apoyo económico.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Otro Desastre -->
+                    <div class="bg-gray-50 rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-red-600 mb-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 1L3 6v6l9 6 9-6V6l-9-5zm0 14.5l-7-4v-4l7-4 7 4v4l-7 4zm-1-7.5l-4-2.25V6.5l4-2.25L15 6.5v2.25l-4 2.25z"/>
+                        </svg>
+                        <h4 class="text-xl font-bold mb-2">Sismo 2017</h4>
+                        <p class="text-gray-600">
+                            Brindamos apoyo en la Ciudad de México y estados aledaños, enfocándonos en la remoción de escombros, albergues temporales y soporte psicológico.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Voluntariado -->
+        <section class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-4 text-center">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">Voluntariado Banamex: Manos a la Obra</h3>
+                <div class="max-w-4xl mx-auto mb-8">
+                    <p class="text-lg md:text-xl text-gray-600">
+                        Nuestros colaboradores se suman a las labores de ayuda y reconstrucción en las zonas de desastre, demostrando el compromiso de Banamex con la sociedad. 
+                    </p>
+                </div>
+                <!-- Aquí podrías poner una galería de fotos o un video -->
+            </div>
+        </section>
+
+        <!-- Sección de Aliados -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-4 text-center">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">Nuestros Aliados Estratégicos</h3>
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-12 max-w-5xl mx-auto">
+                    <!-- Logotipo de Fundación Coppel -->
+                    <div class="p-4 bg-white rounded-lg shadow-lg">
+                         <svg xmlns="http://www.w3.org/2000/svg" class="h-16 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8v-2h3V8h2v3h3v2h-3v4h-2z"/>
+                        </svg>
+                        <p class="mt-2 text-gray-700 font-semibold">Fundación Coppel</p>
+                    </div>
+                    <!-- Logotipo de Fundación Coca-Cola -->
+                    <div class="p-4 bg-white rounded-lg shadow-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8v-2h3V8h2v3h3v2h-3v4h-2z"/>
+                        </svg>
+                        <p class="mt-2 text-gray-700 font-semibold">Fundación Coca-Cola</p>
+                    </div>
+                    <!-- Logotipo de Fundación Gentera -->
+                    <div class="p-4 bg-white rounded-lg shadow-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8v-2h3V8h2v3h3v2h-3v4h-2z"/>
+                        </svg>
+                        <p class="mt-2 text-gray-700 font-semibold">Fundación Gentera</p>
+                    </div>
+                    <!-- Logotipo de Fundación Televisa -->
+                    <div class="p-4 bg-white rounded-lg shadow-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-16 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 15v-4H8v-2h3V8h2v3h3v2h-3v4h-2z"/>
+                        </svg>
+                        <p class="mt-2 text-gray-700 font-semibold">Fundación Televisa</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Donación -->
+        <section class="py-16 md:py-24" id="donar">
+            <div class="container mx-auto px-4">
+                <div class="bg-white rounded-3xl shadow-xl p-8 md:p-12 max-w-4xl mx-auto text-center">
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Dona y Multiplica el Impacto</h3>
+                    <p class="text-gray-600 mb-8 max-w-2xl mx-auto">
+                        Cada contribución, grande o pequeña, ayuda a las familias a recuperar su vida. Tu donación es nuestra fuerza.
+                    </p>
+                    
+                    <!-- Botones de donación -->
+                    <div class="flex flex-wrap justify-center gap-4 mb-6">
+                        <button class="bg-gray-200 text-gray-700 font-semibold py-3 px-6 rounded-full hover:bg-gray-300 transition-colors duration-200">
+                            $500
+                        </button>
+                        <button class="bg-gray-200 text-gray-700 font-semibold py-3 px-6 rounded-full hover:bg-gray-300 transition-colors duration-200">
+                            $1,000
+                        </button>
+                        <button class="bg-gray-200 text-gray-700 font-semibold py-3 px-6 rounded-full hover:bg-gray-300 transition-colors duration-200">
+                            $2,500
+                        </button>
+                    </div>
+
+                    <p class="text-gray-500 text-sm mb-6">O ingresa un monto personalizado</p>
+
+                    <!-- Formulario de Donación -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <input type="number" id="donation-amount" placeholder="Monto" class="w-full sm:w-auto flex-grow px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-500 transition-all duration-300">
+                        <button id="donate-button" class="donation-button text-white font-bold py-3 px-8 rounded-full shadow-lg transform transition-transform duration-300 hover:scale-105 w-full sm:w-auto">
+                            Donar Ahora
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="mb-4 text-sm">&copy; 2024 Fomento Social Banamex. Todos los derechos reservados.</p>
+            <div class="flex justify-center space-x-4 text-gray-400 text-sm">
+                <a href="#" class="hover:underline">Aviso de Privacidad</a>
+                <a href="#" class="hover:underline">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Script para los indicadores de necesidades en tiempo real simulado
+            const foodNeedCounter = document.getElementById('food-need-counter');
+            const waterNeedCounter = document.getElementById('water-need-counter');
+            const shelterNeedCounter = document.getElementById('shelter-need-counter');
+            const medicalNeedCounter = document.getElementById('medical-need-counter');
+
+            // Valores iniciales simulados
+            let foodNeed = 85;
+            let waterNeed = 70;
+            let shelterNeed = 60;
+            let medicalNeed = 45;
+
+            // Función para actualizar los contadores
+            function updateNeedIndicators() {
+                // Simulación de fluctuación de valores
+                foodNeed = Math.min(100, Math.max(0, foodNeed + Math.floor(Math.random() * 5) - 2));
+                waterNeed = Math.min(100, Math.max(0, waterNeed + Math.floor(Math.random() * 5) - 2));
+                shelterNeed = Math.min(100, Math.max(0, shelterNeed + Math.floor(Math.random() * 5) - 2));
+                medicalNeed = Math.min(100, Math.max(0, medicalNeed + Math.floor(Math.random() * 5) - 2));
+
+                foodNeedCounter.textContent = `${foodNeed}%`;
+                waterNeedCounter.textContent = `${waterNeed}%`;
+                shelterNeedCounter.textContent = `${shelterNeed}%`;
+                medicalNeedCounter.textContent = `${medicalNeed}%`;
+            }
+
+            // Actualizar cada 2 segundos para simular tiempo real
+            setInterval(updateNeedIndicators, 2000);
+            updateNeedIndicators(); // Llama a la función al inicio para mostrar valores iniciales
+
+            // Script para la donación
+            const donateButton = document.getElementById('donate-button');
+            const donationAmountInput = document.getElementById('donation-amount');
+            
+            donateButton.addEventListener('click', () => {
+                const amount = donationAmountInput.value;
+                if (amount > 0) {
+                    console.log(`Donación de $${amount} procesada.`);
+                } else {
+                    console.log("Por favor, ingresa una cantidad válida.");
+                }
+            });
+        });
+    </script>
+</body>
+</html>
